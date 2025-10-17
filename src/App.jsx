@@ -8,7 +8,7 @@ function App() {
 
   return (
     <>
-      <h1>o coxão é lindo</h1>
+      <h1>Aula de implantação</h1>
     </>
   )
 }
